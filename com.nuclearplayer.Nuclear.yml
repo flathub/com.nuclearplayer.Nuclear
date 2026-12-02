@@ -32,8 +32,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/nukeop/nuclear.git
-        tag: player@1.56.4
-        commit: 93721f64acee5936812efd90d4a1115acfba1c48
+        tag: player@1.57.0
+        commit: 304c1a31fabb83141dacef68ba501758e477c2d1
       - type: archive
         url: https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.0.0.tgz
         sha256: d0c64efab39d560ef3ae4dc8be5dd08951e5409ed2d53cb6b8317b7713c26333
